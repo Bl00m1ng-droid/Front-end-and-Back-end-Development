@@ -37,7 +37,7 @@ const products = [
     name: "Pioneer Brown Safety Boots",
     category: "Safety Footwear",
     description: "Heavy-duty boots with thick soles and reinforced design, ideal for industrial use.",
-    price: 95.00,
+    price: 30.00,
     sizesAvailable: ["6", "7", "8", "9", "10", "11"],
     image: pioneersafetyshoe
   },
