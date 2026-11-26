@@ -8,17 +8,6 @@ function Footer() {
 
                 <div className="text-sm text-center flex flex-col md:flex-row md:gap-2 items-center">
                     <span>Email:</span>
-                    <a href="mailto:rutendo@nexwellsafety.co.zw" className={linkStyle}>
-                        rutendo@nexwellsafety.co.zw
-                    </a>
-                    <span className="hidden md:inline">|</span>
-                    <a href="mailto:trevor@nexwellsafety.co.zw" className={linkStyle}>
-                        trevor@nexwellsafety.co.zw
-                    </a>
-                </div>
-
-                <div className="text-sm text-center flex flex-col md:flex-row md:gap-2 items-center">
-                    <span>Email:</span>
                     <a href="mailto:sales@nexwellsafety.co.zw" className={linkStyle}>
                         sales@nexwellsafety.co.zw
                     </a>
